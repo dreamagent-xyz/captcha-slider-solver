@@ -680,7 +680,7 @@ Software.
 
 - **GitHub Issues**: [Report bugs or request features](https://github.com/vikrant-project/captcha-slider-solver/issues)
 - **Discussions**: [Join community discussions](https://github.com/vikrant-project/captcha-slider-solver/discussions)
-- **Email**: vikrant.project@example.com (for security disclosures)
+- **Email**: vikrantranahome@gmail.com (for security disclosures)
 
 ---
 
