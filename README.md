@@ -100,7 +100,7 @@ Captcha Slider Solver uses **advanced computer vision** and **human-like automat
 
 #### **1. Clone the Repository**
 ```bash
-git clone https://github.com/vikrant-project/captcha-slider-solver.git
+git clone https://github.com/dreamagent-xyz/captcha-slider-solver.git
 cd captcha-slider-solver
 ```
 
@@ -678,8 +678,8 @@ Software.
 
 ## 📞 **Support & Contact**
 
-- **GitHub Issues**: [Report bugs or request features](https://github.com/vikrant-project/captcha-slider-solver/issues)
-- **Discussions**: [Join community discussions](https://github.com/vikrant-project/captcha-slider-solver/discussions)
+- **GitHub Issues**: [Report bugs or request features](https://github.com/dreamagent-xyz/captcha-slider-solver/issues)
+- **Discussions**: [Join community discussions](https://github.com/dreamagent-xyz/captcha-slider-solver/discussions)
 - **Email**: vikrantranahome@gmail.com (for security disclosures)
 
 ---
